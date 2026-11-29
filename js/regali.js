@@ -26,7 +26,7 @@ const messaggiRuotaRoccioso = [
   "In realtà i messaggi sono tutti dolci... io amo tutto di te, non c'è nulla che odio. AMO OGNI SINGOLA COSA DI TE, capirai quando leggerai il resto.",
   "Amo il modo in cui mi fai sorridere anche nei giorni più difficili.",
   "Sei la persona più speciale che abbia mai conosciuto.",
-  "Amo la tua voce quando mi parli la sera.",
+  "Amo la tua voce quando mi parli di qualsiasi cosa. amo sentirti.",
   "La tua dolcezza riesce sempre a scaldate il mio cuore.",
   "Sei fantastica esattamente così come sei, non cambiare mai.",
   "Amo come riesci a rendere unico ogni singolo momento insieme.",
