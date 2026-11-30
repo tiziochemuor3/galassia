@@ -516,11 +516,13 @@ function verificaPinCuoreGiallo() {
       testo: "Ed eccola che prova a rovinare il momento.\nMa visto che io sono FOLLEMENTE INNAMORATO DELL'AMORE DELLA MIA VITA, cioè te, ti voglio solo dire che, nonostante tutto, nonostante le scenate, o quando fai la dura o quando litighiamo per stupidate, io ti amo, io ti amo così tanto che non si può spiegare.\nSei l'amore della mia vita, l'unica persona che voglio al mio fianco, e io voglio solo te, nient'altro. Amo tutto di te: amo ogni singola sfumatura del tuo carattere e, te lo giuro, amo tutte quelle cose che tu chiami 'difetti', ma che in realtà per me sono semplicemente perfette così come sono.\nSei il mio punto di riferimento e io sono così fiero di te, orgoglioso di te in qualsiasi occasione, di come sei e di come fai. Sei il mio idolo più grande per il modo in cui affronti le cose, per la forza che ci metti e per tutto quello che sei. Non ti cambierei mai con nessun'altra al mondo... perchè sei la mia scema preferita, tu per me sei casa, per me.. tu sei amore per me.\nComunque, se vuoi dediche migliori la prossima volta, vedi di farmi sciogliere il cuore... e chissà che cosa ci vuole per farmelo sciogliere davvero (questo indizio l'ho detto solo a te, MI ASPETTO QUINDI CHE TU RIESCA AD ANDARE OLTRE.).\nMa comunque...\nNon per farti un torto... anzi, forse sì Ma sappi che ci sono altre 3 dediche nascoste. Secondo me non ci arrivi, visto che comunque io le ho fatte e voglio (forse) che tu le trovi. Ti do un indizio: prova a cambiare la password che hai messo, magari scopri qualcosa... chi lo sa. Ovviamente le dediche cambiano in base alla password, chissà cosa ho messo nelle altre dediche.."
     },
 
-    "fotooo": {
+    "fotooo7348934": {
       titolo: "non puoi essere seria..",
-      testo: "Wow. Tu sei una persona strana. Te ne esci con delle uscite strane... tipo cito testuali parole 'tu mi faresti un ditalino' e ne fai anche altre 'mi disegni un cuore con il cazzo'... e poi mi hai fatto una richiesta. Quindi mhh, se mi mandi proprio questo messaggio ti manderò la cosa richiesta. Purtroppo sei davvero strana ma ti amo così, pervertita che sei o no. Io ti amo, e sì, le cose che ho detto in chiamata alla tua domanda le penso. in caso non hai capito. 'mi faresti un' penso che ora si più chiaro.. non ci credo che sul serio te lo sto scrivendo. Vedremo appena ci vediamo se sarai così audace come lo sei in chiamata... vai a scrivermi 'ho trovato il messaggio nascosto della foto' e io te la manderò. Forse."
+      //da cambiare dato che abbiamo cambiato il piano di una cosa ma questa la mantengo sul piano provocante e vabbe si è capito.
+      testo: "Wow. Tu sei una persona strana. Te ne esci con delle uscite strane... tipo cito testuali parole 'tu mi faresti un ditalino? cioè se ci incontriamo e ti chiedessi di farmelo me lo faresti?' e ne fai anche altre 'mi disegni un cuore con il cazzo'... sei cosi strana, anzi, sei adorabile, sei l'amore della mia vita,"
     }
   };
+
 
   if (dedicheCuoreGiallo[inputUtente]) {
     msg.style.color = "#00ff88";
